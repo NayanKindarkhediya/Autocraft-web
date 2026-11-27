@@ -1,5 +1,5 @@
 <div align="center">
-<img src="public/logo.webp" alt="Autocraft Web Logo" width="110" />
+<img src="logo.webp" alt="Autocraft Web Logo" width="110" />
 # AUTOCRAFT WEB
  
 **Premium websites for growing businesses.**
@@ -102,9 +102,9 @@ Almost everything is editable from **`src/data.js`**:
  
 ```js
 export const CONFIG = {
-  whatsapp: "91XXXXXXXXXX", // country code, no "+"
-  phone: "+91 XXXXX XXXXX",
-  email: "you@example.com",
+  whatsapp: "917859815617", // country code, no "+"
+  phone: "+91 7859815617",
+  email: "autocraftweb.in@gmail.com",
   city: "Surat, Gujarat, India",
   instagram: "https://instagram.com/...",
   linkedin: "https://linkedin.com/...",
