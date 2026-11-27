@@ -1,6 +1,5 @@
 <div align="center">
 <img src="logo.webp" alt="Autocraft Web Logo" width="110" />
-# AUTOCRAFT WEB
  
 **Premium websites for growing businesses.**
  
